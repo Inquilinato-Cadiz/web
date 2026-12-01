@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-01",
-  "source_updated_at": "2026-11-01",
-  "total": 21617,
-  "places": 122252,
+  "generated_at": "2026-12-01",
+  "source_updated_at": "2026-12-01",
+  "total": 21577,
+  "places": 122729,
   "municipios": [
     {
       "slug": "alcala-de-los-gazules",
       "name": "Alcalá de los Gazules",
-      "total": 31,
-      "places": 141,
+      "total": 32,
+      "places": 144,
       "bbox": [
         -5.730597,
         36.458997,
@@ -43,8 +43,8 @@
     {
       "slug": "algeciras",
       "name": "Algeciras",
-      "total": 173,
-      "places": 984,
+      "total": 174,
+      "places": 991,
       "bbox": [
         -5.613647,
         36.019371,
@@ -67,8 +67,8 @@
     {
       "slug": "arcos-de-la-frontera",
       "name": "Arcos de la Frontera",
-      "total": 243,
-      "places": 1290,
+      "total": 239,
+      "places": 1266,
       "bbox": [
         -5.932155,
         36.697547,
@@ -79,8 +79,8 @@
     {
       "slug": "barbate",
       "name": "Barbate",
-      "total": 1024,
-      "places": 5669,
+      "total": 1016,
+      "places": 5874,
       "bbox": [
         -6.046085,
         36.101701,
@@ -91,10 +91,10 @@
     {
       "slug": "benalup-casas-viejas",
       "name": "Benalup-Casas Viejas",
-      "total": 26,
-      "places": 135,
+      "total": 25,
+      "places": 129,
       "bbox": [
-        -5.822526,
+        -5.817654,
         36.326597,
         -5.798568,
         36.346064
@@ -127,8 +127,8 @@
     {
       "slug": "cadiz",
       "name": "Cádiz",
-      "total": 2411,
-      "places": 12470,
+      "total": 2412,
+      "places": 12621,
       "bbox": [
         -6.306469,
         36.312016,
@@ -151,8 +151,8 @@
     {
       "slug": "chiclana-de-la-frontera",
       "name": "Chiclana de la Frontera",
-      "total": 2585,
-      "places": 15557,
+      "total": 2580,
+      "places": 15537,
       "bbox": [
         -6.275714,
         36.277093,
@@ -163,8 +163,8 @@
     {
       "slug": "chipiona",
       "name": "Chipiona",
-      "total": 715,
-      "places": 4035,
+      "total": 712,
+      "places": 4016,
       "bbox": [
         -6.441744,
         36.690835,
@@ -175,8 +175,8 @@
     {
       "slug": "conil-de-la-frontera",
       "name": "Conil de la Frontera",
-      "total": 2993,
-      "places": 16426,
+      "total": 2999,
+      "places": 16489,
       "bbox": [
         -6.155552,
         36.271906,
@@ -211,8 +211,8 @@
     {
       "slug": "el-puerto-de-santa-maria",
       "name": "El Puerto de Santa María",
-      "total": 1831,
-      "places": 10642,
+      "total": 1832,
+      "places": 10733,
       "bbox": [
         -6.287591,
         36.569231,
@@ -247,8 +247,8 @@
     {
       "slug": "jerez-de-la-frontera",
       "name": "Jerez de la Frontera",
-      "total": 1458,
-      "places": 7974,
+      "total": 1452,
+      "places": 7940,
       "bbox": [
         -6.259781,
         36.592557,
@@ -271,8 +271,8 @@
     {
       "slug": "la-linea-de-la-concepcion",
       "name": "La Línea de la Concepción",
-      "total": 214,
-      "places": 1247,
+      "total": 211,
+      "places": 1229,
       "bbox": [
         -5.369573,
         36.156724,
@@ -295,8 +295,8 @@
     {
       "slug": "medina-sidonia",
       "name": "Medina-Sidonia",
-      "total": 54,
-      "places": 280,
+      "total": 53,
+      "places": 274,
       "bbox": [
         -5.943458,
         36.369479,
@@ -307,8 +307,8 @@
     {
       "slug": "olvera",
       "name": "Olvera",
-      "total": 24,
-      "places": 132,
+      "total": 23,
+      "places": 127,
       "bbox": [
         -5.270418,
         36.932617,
@@ -343,8 +343,8 @@
     {
       "slug": "puerto-real",
       "name": "Puerto Real",
-      "total": 190,
-      "places": 1049,
+      "total": 189,
+      "places": 1041,
       "bbox": [
         -6.294566,
         36.492559,
@@ -362,8 +362,8 @@
     {
       "slug": "rota",
       "name": "Rota",
-      "total": 1141,
-      "places": 6968,
+      "total": 1136,
+      "places": 7017,
       "bbox": [
         -6.418933,
         36.616527,
@@ -374,8 +374,8 @@
     {
       "slug": "san-fernando",
       "name": "San Fernando",
-      "total": 240,
-      "places": 1544,
+      "total": 238,
+      "places": 1534,
       "bbox": [
         -6.297759,
         36.372538,
@@ -400,8 +400,8 @@
     {
       "slug": "san-roque",
       "name": "San Roque",
-      "total": 1219,
-      "places": 8297,
+      "total": 1218,
+      "places": 8292,
       "bbox": [
         -5.446302,
         36.133819,
@@ -412,8 +412,8 @@
     {
       "slug": "sanlucar-de-barrameda",
       "name": "Sanlúcar de Barrameda",
-      "total": 1455,
-      "places": 8255,
+      "total": 1445,
+      "places": 8201,
       "bbox": [
         -6.394822,
         36.749853,
@@ -424,8 +424,8 @@
     {
       "slug": "setenil-de-las-bodegas",
       "name": "Setenil de las Bodegas",
-      "total": 23,
-      "places": 119,
+      "total": 22,
+      "places": 117,
       "bbox": [
         -5.207573,
         36.852036,
@@ -436,8 +436,8 @@
     {
       "slug": "tarifa",
       "name": "Tarifa",
-      "total": 2919,
-      "places": 15589,
+      "total": 2918,
+      "places": 15644,
       "bbox": [
         -5.84292,
         36.010207,
@@ -479,8 +479,8 @@
     {
       "slug": "vejer-de-la-frontera",
       "name": "Vejer de la Frontera",
-      "total": 400,
-      "places": 1932,
+      "total": 402,
+      "places": 1990,
       "bbox": [
         -6.075413,
         36.189374,
@@ -515,8 +515,8 @@
     {
       "slug": "zahara-de-la-sierra",
       "name": "Zahara de la Sierra",
-      "total": 15,
-      "places": 87,
+      "total": 16,
+      "places": 93,
       "bbox": [
         -5.40971,
         36.83801,

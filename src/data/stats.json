@@ -1,211 +1,218 @@
 {
-  "generated_at": "2026-11-01",
-  "source_updated_at": "2026-11-01",
+  "generated_at": "2026-12-01",
+  "source_updated_at": "2026-12-01",
   "province": {
-    "total": 21617,
-    "places": 122252,
-    "skipped_without_valid_coordinates": 591,
+    "total": 21577,
+    "places": 122729,
+    "skipped_without_valid_coordinates": 629,
     "by_type": {
-      "VUT": 21446,
-      "AT": 171
+      "VUT": 21390,
+      "AT": 187
     },
     "by_group": {
-      "Completa": 20647,
-      "Por habitaciones": 789,
-      "Edificio/Complejo": 106,
-      "Conjunto": 65,
+      "Completa": 20595,
+      "Por habitaciones": 785,
+      "Edificio/Complejo": 115,
+      "Conjunto": 72,
       "sin dato": 10
     },
     "by_year": {
       "1990": 1,
+      "1996": 1,
       "2000": 1,
-      "2004": 1,
+      "2004": 2,
       "2005": 2,
-      "2006": 1,
-      "2012": 3,
-      "2016": 1470,
-      "2017": 1908,
+      "2006": 3,
+      "2007": 1,
+      "2008": 1,
+      "2009": 1,
+      "2010": 2,
+      "2011": 1,
+      "2012": 4,
+      "2013": 1,
+      "2016": 1469,
+      "2017": 1910,
       "2018": 1920,
-      "2019": 2576,
-      "2020": 1451,
-      "2021": 1550,
-      "2022": 2320,
-      "2023": 2063,
-      "2024": 2908,
-      "2025": 2495,
-      "2026": 947
+      "2019": 2574,
+      "2020": 1449,
+      "2021": 1549,
+      "2022": 2318,
+      "2023": 2060,
+      "2024": 2905,
+      "2025": 2421,
+      "2026": 981
     },
     "companies": [
       {
-        "name": "ALQUILER VACACIONAL TURISMO E INNOVACIÓN SOCIAL SCA",
-        "count": 80
+        "name": "ZAHARA ALQUILERES SL",
+        "count": 88
       },
       {
         "name": "OLE SOLUTIONS HOLIDAY RENTALS S.L.",
-        "count": 79
+        "count": 82
       },
       {
         "name": "DUNA BEDUINA SERVICIOS TURISTÍCOS, S.L.",
         "count": 78
       },
       {
-        "name": "ZAHARA ALQUILERES SL",
-        "count": 73
+        "name": "ALQUILER VACACIONAL TURISMO E INNOVACIÓN SOCIAL SCA",
+        "count": 76
       },
       {
         "name": "APARTMENTS TIME S.L.",
-        "count": 56
+        "count": 59
       },
       {
-        "name": "AC GESTION CADIZ S.L.",
-        "count": 52
+        "name": "AC GESTION CADIZ",
+        "count": 54
       },
       {
-        "name": "SHERRYFLAT S.L",
-        "count": 40
+        "name": "CAMPOMAR TRAVEL S.L.",
+        "count": 46
+      },
+      {
+        "name": "SHERRYFLAT SL",
+        "count": 44
       },
       {
         "name": "TARIFA COZY HOUSE SL",
+        "count": 38
+      },
+      {
+        "name": "STAYCARE S.L.U.",
         "count": 37
       },
       {
-        "name": "CAMPOMAR TRAVEL, S.L.",
+        "name": "INMOPUNTA ALSOL SL",
         "count": 34
+      },
+      {
+        "name": "Servicios Inmobiliarios Nuesta Zahara, S.L",
+        "count": 33
       },
       {
         "name": "ABBANA SERVICIOS INMOBILIARIOS, S.L",
         "count": 28
       },
       {
+        "name": "HOLIDAYS INCOMING S.L.",
+        "count": 28
+      },
+      {
         "name": "ALQUILARE WEB",
         "count": 26
-      },
-      {
-        "name": "INMOPUNTA ALSOL, SL",
-        "count": 26
-      },
-      {
-        "name": "HOLIDAYS INCOMING S.L.",
-        "count": 25
-      },
-      {
-        "name": "STAYCARE, S.L.U.",
-        "count": 23
-      },
-      {
-        "name": "LITTLE APARTMENTS S.L.",
-        "count": 20
       }
     ],
-    "individuals_count": 18375,
+    "individuals_count": 18302,
     "by_municipio": [
       {
         "slug": "conil-de-la-frontera",
         "name": "Conil de la Frontera",
-        "total": 2993,
-        "places": 16426
+        "total": 2999,
+        "places": 16489
       },
       {
         "slug": "tarifa",
         "name": "Tarifa",
-        "total": 2919,
-        "places": 15589
+        "total": 2918,
+        "places": 15644
       },
       {
         "slug": "chiclana-de-la-frontera",
         "name": "Chiclana de la Frontera",
-        "total": 2585,
-        "places": 15557
+        "total": 2580,
+        "places": 15537
       },
       {
         "slug": "cadiz",
         "name": "Cádiz",
-        "total": 2411,
-        "places": 12470
+        "total": 2412,
+        "places": 12621
       },
       {
         "slug": "el-puerto-de-santa-maria",
         "name": "El Puerto de Santa María",
-        "total": 1831,
-        "places": 10642
+        "total": 1832,
+        "places": 10733
       },
       {
         "slug": "jerez-de-la-frontera",
         "name": "Jerez de la Frontera",
-        "total": 1458,
-        "places": 7974
+        "total": 1452,
+        "places": 7940
       },
       {
         "slug": "sanlucar-de-barrameda",
         "name": "Sanlúcar de Barrameda",
-        "total": 1455,
-        "places": 8255
+        "total": 1445,
+        "places": 8201
       },
       {
         "slug": "san-roque",
         "name": "San Roque",
-        "total": 1219,
-        "places": 8297
+        "total": 1218,
+        "places": 8292
       },
       {
         "slug": "rota",
         "name": "Rota",
-        "total": 1141,
-        "places": 6968
+        "total": 1136,
+        "places": 7017
       },
       {
         "slug": "barbate",
         "name": "Barbate",
-        "total": 1024,
-        "places": 5669
+        "total": 1016,
+        "places": 5874
       },
       {
         "slug": "chipiona",
         "name": "Chipiona",
-        "total": 715,
-        "places": 4035
+        "total": 712,
+        "places": 4016
       },
       {
         "slug": "vejer-de-la-frontera",
         "name": "Vejer de la Frontera",
-        "total": 400,
-        "places": 1932
+        "total": 402,
+        "places": 1990
       },
       {
         "slug": "arcos-de-la-frontera",
         "name": "Arcos de la Frontera",
-        "total": 243,
-        "places": 1290
+        "total": 239,
+        "places": 1266
       },
       {
         "slug": "san-fernando",
         "name": "San Fernando",
-        "total": 240,
-        "places": 1544
+        "total": 238,
+        "places": 1534
       },
       {
         "slug": "la-linea-de-la-concepcion",
         "name": "La Línea de la Concepción",
-        "total": 214,
-        "places": 1247
+        "total": 211,
+        "places": 1229
       },
       {
         "slug": "puerto-real",
         "name": "Puerto Real",
-        "total": 190,
-        "places": 1049
+        "total": 189,
+        "places": 1041
       },
       {
         "slug": "algeciras",
         "name": "Algeciras",
-        "total": 173,
-        "places": 984
+        "total": 174,
+        "places": 991
       },
       {
         "slug": "medina-sidonia",
         "name": "Medina-Sidonia",
-        "total": 54,
-        "places": 280
+        "total": 53,
+        "places": 274
       },
       {
         "slug": "grazalema",
@@ -222,14 +229,14 @@
       {
         "slug": "alcala-de-los-gazules",
         "name": "Alcalá de los Gazules",
-        "total": 31,
-        "places": 141
+        "total": 32,
+        "places": 144
       },
       {
         "slug": "benalup-casas-viejas",
         "name": "Benalup-Casas Viejas",
-        "total": 26,
-        "places": 135
+        "total": 25,
+        "places": 129
       },
       {
         "slug": "benaocaz",
@@ -240,14 +247,8 @@
       {
         "slug": "olvera",
         "name": "Olvera",
-        "total": 24,
-        "places": 132
-      },
-      {
-        "slug": "setenil-de-las-bodegas",
-        "name": "Setenil de las Bodegas",
         "total": 23,
-        "places": 119
+        "places": 127
       },
       {
         "slug": "algodonales",
@@ -256,10 +257,22 @@
         "places": 117
       },
       {
+        "slug": "setenil-de-las-bodegas",
+        "name": "Setenil de las Bodegas",
+        "total": 22,
+        "places": 117
+      },
+      {
         "slug": "prado-del-rey",
         "name": "Prado del Rey",
         "total": 18,
         "places": 87
+      },
+      {
+        "slug": "zahara-de-la-sierra",
+        "name": "Zahara de la Sierra",
+        "total": 16,
+        "places": 93
       },
       {
         "slug": "los-barrios",
@@ -272,12 +285,6 @@
         "name": "Ubrique",
         "total": 15,
         "places": 187
-      },
-      {
-        "slug": "zahara-de-la-sierra",
-        "name": "Zahara de la Sierra",
-        "total": 15,
-        "places": 87
       },
       {
         "slug": "jimena-de-la-frontera",
@@ -374,19 +381,19 @@
   "municipios": {
     "alcala-de-los-gazules": {
       "name": "Alcalá de los Gazules",
-      "total": 31,
-      "places": 141,
+      "total": 32,
+      "places": 144,
       "skipped_without_valid_coordinates": 7,
       "by_type": {
-        "VUT": 31
+        "VUT": 32
       },
       "by_group": {
-        "Completa": 28,
+        "Completa": 29,
         "Por habitaciones": 2,
         "sin dato": 1
       },
       "by_postal_code": {
-        "11180": 31
+        "11180": 32
       },
       "by_year": {
         "2021": 2,
@@ -394,7 +401,7 @@
         "2023": 7,
         "2024": 7,
         "2025": 8,
-        "2026": 5
+        "2026": 6
       },
       "companies": [
         {
@@ -406,7 +413,7 @@
           "count": 1
         }
       ],
-      "individuals_count": 29
+      "individuals_count": 30
     },
     "alcala-del-valle": {
       "name": "Alcalá del Valle",
@@ -465,15 +472,15 @@
     },
     "algeciras": {
       "name": "Algeciras",
-      "total": 173,
-      "places": 984,
+      "total": 174,
+      "places": 991,
       "skipped_without_valid_coordinates": 4,
       "by_type": {
-        "VUT": 170,
+        "VUT": 171,
         "AT": 3
       },
       "by_group": {
-        "Completa": 148,
+        "Completa": 149,
         "Por habitaciones": 22,
         "Conjunto": 2,
         "Edificio/Complejo": 1
@@ -481,11 +488,11 @@
       "by_postal_code": {
         "11201": 33,
         "11202": 12,
-        "11203": 24,
+        "11203": 25,
         "11204": 19,
         "11205": 24,
-        "11206": 10,
-        "11207": 50,
+        "11206": 9,
+        "11207": 51,
         "11401": 1
       },
       "by_year": {
@@ -498,24 +505,36 @@
         "2022": 13,
         "2023": 12,
         "2024": 37,
-        "2025": 40,
-        "2026": 15
+        "2025": 39,
+        "2026": 17
       },
       "companies": [
         {
-          "name": "CARPINTERIA ALGECIREÑA, S.L.",
+          "name": "RENTAL MANAGER S",
           "count": 4
         },
         {
-          "name": "RENTAL MANAGER SL",
-          "count": 4
+          "name": "GESTION DE HOSPEDAJES DEL SUR SL",
+          "count": 2
+        },
+        {
+          "name": "BRICOMADER ALGECIRAS, S.L.",
+          "count": 2
         },
         {
           "name": "BAVARIA INVEST, SOCIEDAD LIMITADA",
           "count": 2
         },
         {
-          "name": "MULTISERVICIOS Y PUBLICIDAD ONLINE S.L.",
+          "name": "UNOVI PROYECTOS Y DESARROLLOS, S.L.",
+          "count": 2
+        },
+        {
+          "name": "NERMIRA PATRIMONIAL, S.L.",
+          "count": 2
+        },
+        {
+          "name": "CARPINTERIA ALGECIREÑA S.L.",
           "count": 2
         },
         {
@@ -531,19 +550,11 @@
           "count": 1
         },
         {
-          "name": "GESTION DE HOSPEDAJES DEL SUR SL",
-          "count": 1
-        },
-        {
           "name": "HOSTELERIA RAMAGA SL",
           "count": 1
         },
         {
-          "name": "ipoint comunicacion masiva,S.L.",
-          "count": 1
-        },
-        {
-          "name": "UNOVI, S.L.",
+          "name": "ipoint comunicacion masiva,s.l.",
           "count": 1
         },
         {
@@ -551,11 +562,7 @@
           "count": 1
         },
         {
-          "name": "NERMIRA PATRIMONIAL, S.L.",
-          "count": 1
-        },
-        {
-          "name": "UNOVI PROYECTOS Y DESARROLLOS, S.L.",
+          "name": "MULTISERVICIOS Y PUBLICIDAD ONLINE S.L.",
           "count": 1
         },
         {
@@ -599,21 +606,21 @@
     },
     "arcos-de-la-frontera": {
       "name": "Arcos de la Frontera",
-      "total": 243,
-      "places": 1290,
-      "skipped_without_valid_coordinates": 13,
+      "total": 239,
+      "places": 1266,
+      "skipped_without_valid_coordinates": 15,
       "by_type": {
-        "VUT": 242,
+        "VUT": 238,
         "AT": 1
       },
       "by_group": {
-        "Completa": 220,
-        "Por habitaciones": 22,
+        "Completa": 217,
+        "Por habitaciones": 21,
         "Conjunto": 1
       },
       "by_postal_code": {
         "11620": 3,
-        "11630": 227,
+        "11630": 223,
         "11638": 12,
         "11650": 1
       },
@@ -627,7 +634,7 @@
         "2022": 26,
         "2023": 25,
         "2024": 56,
-        "2025": 47,
+        "2025": 43,
         "2026": 14
       },
       "companies": [
@@ -640,7 +647,15 @@
           "count": 4
         },
         {
+          "name": "ARROYAL MILLAN INVERSIONES SL",
+          "count": 2
+        },
+        {
           "name": "INVERSIONES Y PATRIMONIO HERMANOS ALBA S.L.",
+          "count": 2
+        },
+        {
+          "name": "TRIANITA APARTAMENTOS, S.L.",
           "count": 2
         },
         {
@@ -656,7 +671,7 @@
           "count": 1
         },
         {
-          "name": "LUXURY STONE INSTALLERS, SOCIEDAD LIMITADA",
+          "name": "LUXURY STONE INSTALLERS, SL",
           "count": 1
         },
         {
@@ -682,47 +697,41 @@
         {
           "name": "ARCOS FAIRWAYS S.L.U.",
           "count": 1
-        },
-        {
-          "name": "Arroyal Millan Inversiones SL",
-          "count": 1
-        },
-        {
-          "name": "ARROYAL MILLAN INVERSIONES SL",
-          "count": 1
         }
       ],
-      "individuals_count": 202
+      "individuals_count": 199
     },
     "barbate": {
       "name": "Barbate",
-      "total": 1024,
-      "places": 5669,
-      "skipped_without_valid_coordinates": 44,
+      "total": 1016,
+      "places": 5874,
+      "skipped_without_valid_coordinates": 45,
       "by_type": {
-        "VUT": 1006,
-        "AT": 18
+        "VUT": 996,
+        "AT": 20
       },
       "by_group": {
-        "Completa": 985,
+        "Completa": 975,
         "Por habitaciones": 21,
-        "Conjunto": 10,
-        "Edificio/Complejo": 8
+        "Conjunto": 11,
+        "Edificio/Complejo": 9
       },
       "by_postal_code": {
         "1160": 2,
         "11011": 1,
         "11150": 6,
-        "11159": 156,
-        "11160": 469,
+        "11159": 154,
+        "11160": 464,
         "11205": 1,
         "11303": 1,
-        "11393": 387,
+        "11393": 386,
         "33440": 1
       },
       "by_year": {
         "2004": 1,
         "2005": 1,
+        "2006": 1,
+        "2009": 1,
         "2012": 1,
         "2016": 63,
         "2017": 66,
@@ -732,29 +741,33 @@
         "2021": 42,
         "2022": 93,
         "2023": 101,
-        "2024": 166,
-        "2025": 183,
-        "2026": 94
+        "2024": 165,
+        "2025": 176,
+        "2026": 92
       },
       "companies": [
         {
-          "name": "Servicios Inmobiliarios Nuestra Zahara, S.L.",
-          "count": 7
+          "name": "Servicios Inmobiliarios Nuesta Zahara, S.L",
+          "count": 21
         },
         {
-          "name": "SOL ZAHARA SERVICIOS INMOBILIARIOS 2018 S.L",
-          "count": 7
+          "name": "SOL ZAHARA SERVICIOS INMOBILIARIOS 2018, S.L",
+          "count": 8
         },
         {
           "name": "ZAHARA ALQUILERES SL",
-          "count": 6
+          "count": 7
         },
         {
           "name": "SERENO TECH SL",
           "count": 5
         },
         {
-          "name": "EL CAPI DE ZAHORA SL",
+          "name": "CANOS DE MECA GESTION SL",
+          "count": 4
+        },
+        {
+          "name": "RODRIGUEZ Y GALLARDO S.L.",
           "count": 4
         },
         {
@@ -762,11 +775,11 @@
           "count": 4
         },
         {
-          "name": "Serv Inmob Nuestra Zahara, S.L.",
-          "count": 4
+          "name": "TRAFALGAR CONSULTING SL",
+          "count": 3
         },
         {
-          "name": "TRAFALGAR CONSULTING SL",
+          "name": "CARAME REAL ESTATE SL",
           "count": 3
         },
         {
@@ -774,16 +787,16 @@
           "count": 3
         },
         {
-          "name": "Nuestra Zahara, S.L.",
-          "count": 3
-        },
-        {
-          "name": "Serv. Inmob. Nuestra Zahara, S.L.",
+          "name": "ABALADOS, SLU",
           "count": 3
         },
         {
           "name": "TRAFALGAR ADVENTURE, S.L.",
           "count": 3
+        },
+        {
+          "name": "GUIROLA BARRIOS INVERSIONES, SL",
+          "count": 2
         },
         {
           "name": "APARTAMENTOS BARBATE S.L",
@@ -792,13 +805,9 @@
         {
           "name": "TRANQUILIDAD MEDITERRANEA SL",
           "count": 2
-        },
-        {
-          "name": "CAÑOS DE MECA GESTION SL",
-          "count": 2
         }
       ],
-      "individuals_count": 857
+      "individuals_count": 844
     },
     "los-barrios": {
       "name": "Los Barrios",
@@ -845,17 +854,17 @@
     },
     "benalup-casas-viejas": {
       "name": "Benalup-Casas Viejas",
-      "total": 26,
-      "places": 135,
+      "total": 25,
+      "places": 129,
       "skipped_without_valid_coordinates": 1,
       "by_type": {
-        "VUT": 26
+        "VUT": 25
       },
       "by_group": {
-        "Completa": 26
+        "Completa": 25
       },
       "by_postal_code": {
-        "11190": 26
+        "11190": 25
       },
       "by_year": {
         "2019": 1,
@@ -863,17 +872,13 @@
         "2022": 5,
         "2023": 5,
         "2024": 5,
-        "2025": 5,
+        "2025": 4,
         "2026": 4
       },
       "companies": [
         {
-          "name": "KAMAL VACACIONAL SL",
-          "count": 1
-        },
-        {
           "name": "KAMAL VACAIONAL SL",
-          "count": 1
+          "count": 2
         },
         {
           "name": "LITHOS ARQUITECTURA Y CONSTRUCCION SL",
@@ -884,13 +889,13 @@
           "count": 1
         }
       ],
-      "individuals_count": 22
+      "individuals_count": 21
     },
     "benaocaz": {
       "name": "Benaocaz",
       "total": 24,
       "places": 119,
-      "skipped_without_valid_coordinates": 2,
+      "skipped_without_valid_coordinates": 3,
       "by_type": {
         "VUT": 24
       },
@@ -923,7 +928,7 @@
       "name": "Bornos",
       "total": 3,
       "places": 24,
-      "skipped_without_valid_coordinates": 0,
+      "skipped_without_valid_coordinates": 1,
       "by_type": {
         "VUT": 3
       },
@@ -974,7 +979,11 @@
       },
       "companies": [
         {
-          "name": "LETRAS LANGUAGE SOLUTIONS, S.L.",
+          "name": "ART LIFE SCIENCES S.L.",
+          "count": 2
+        },
+        {
+          "name": "LETRAS LANGUAGE SOLUTIONS",
           "count": 1
         },
         {
@@ -982,19 +991,11 @@
           "count": 1
         },
         {
-          "name": "ART LIFe Sciences S.L.",
-          "count": 1
-        },
-        {
-          "name": "ART LIFE SCIENCES S.L.",
-          "count": 1
-        },
-        {
           "name": "INVERSIONES VICTMAN, S.L",
           "count": 1
         },
         {
-          "name": "AC GESTION CADIZ S.L.",
+          "name": "AC GESTION CADIZ",
           "count": 1
         },
         {
@@ -1006,18 +1007,18 @@
     },
     "cadiz": {
       "name": "Cádiz",
-      "total": 2411,
-      "places": 12470,
+      "total": 2412,
+      "places": 12621,
       "skipped_without_valid_coordinates": 1,
       "by_type": {
-        "VUT": 2370,
-        "AT": 41
+        "VUT": 2368,
+        "AT": 44
       },
       "by_group": {
-        "Completa": 2268,
+        "Completa": 2266,
         "Por habitaciones": 102,
-        "Edificio/Complejo": 34,
-        "Conjunto": 7
+        "Edificio/Complejo": 36,
+        "Conjunto": 8
       },
       "by_postal_code": {
         "1008": 1,
@@ -1026,24 +1027,26 @@
         "11002": 417,
         "11003": 307,
         "11004": 233,
-        "11005": 303,
+        "11005": 304,
         "11006": 119,
         "11007": 83,
         "11008": 192,
-        "11009": 129,
-        "11010": 199,
+        "11009": 128,
+        "11010": 200,
         "11011": 174,
         "11012": 34
       },
       "by_year": {
         "2005": 1,
+        "2007": 1,
+        "2013": 1,
         "2016": 174,
-        "2017": 237,
-        "2018": 342,
+        "2017": 238,
+        "2018": 341,
         "2019": 446,
         "2020": 311,
         "2021": 377,
-        "2022": 325,
+        "2022": 324,
         "2023": 82,
         "2024": 76,
         "2025": 39,
@@ -1051,67 +1054,67 @@
       },
       "companies": [
         {
-          "name": "ALQUILER VACACIONAL TURISMO E INNOVACIÓN SOCIAL SCA",
-          "count": 80
-        },
-        {
           "name": "DUNA BEDUINA SERVICIOS TURISTÍCOS, S.L.",
           "count": 77
         },
         {
-          "name": "APARTMENTS TIME S.L.",
-          "count": 54
+          "name": "ALQUILER VACACIONAL TURISMO E INNOVACIÓN SOCIAL SCA",
+          "count": 76
         },
         {
-          "name": "AC GESTION CADIZ S.L.",
-          "count": 39
+          "name": "APARTMENTS TIME S.L.",
+          "count": 56
+        },
+        {
+          "name": "AC GESTION CADIZ",
+          "count": 40
         },
         {
           "name": "LITTLE APARTMENTS S.L.",
-          "count": 20
+          "count": 19
         },
         {
-          "name": "GADES GESTIÓN TURÍSTICA SL",
-          "count": 12
+          "name": "Gades Gestión Turística",
+          "count": 14
+        },
+        {
+          "name": "CONTRATACIONES HOSTELERAS SLU",
+          "count": 5
+        },
+        {
+          "name": "GENTEEL HOME GESTORA SLU",
+          "count": 5
         },
         {
           "name": "GADES 2012 DESARROLLOS INMOBILIARIOS,S.L.",
-          "count": 6
+          "count": 5
         },
         {
-          "name": "GENTEEL HOME GESTORA S.L.U.",
-          "count": 5
+          "name": "CBR TURISMO S.L.",
+          "count": 3
+        },
+        {
+          "name": "PERSONA FISICA",
+          "count": 3
         },
         {
           "name": "URBANSUITE GESTIÓN TURÍSTICA SL",
           "count": 3
         },
         {
-          "name": "CONTRATACIONES HOSTELERAS S.L.U.",
+          "name": "WOLF ACQUISITIONS",
+          "count": 3
+        },
+        {
+          "name": "BITIONA 001",
           "count": 3
         },
         {
           "name": "SERAE S. COOP. AND.",
           "count": 3
-        },
-        {
-          "name": "SAGRA HOTELS, SL",
-          "count": 2
-        },
-        {
-          "name": "MELINA HOTELS, SL",
-          "count": 2
-        },
-        {
-          "name": "FEREST CONSULTORES Y ASESORES SL",
-          "count": 2
-        },
-        {
-          "name": "CONTRATACIONES HOSTELERAS SLU",
-          "count": 2
         }
       ],
-      "individuals_count": 1871
+      "individuals_count": 1866
     },
     "castellar-de-la-frontera": {
       "name": "Castellar de la Frontera",
@@ -1143,15 +1146,15 @@
     },
     "chiclana-de-la-frontera": {
       "name": "Chiclana de la Frontera",
-      "total": 2585,
-      "places": 15557,
-      "skipped_without_valid_coordinates": 89,
+      "total": 2580,
+      "places": 15537,
+      "skipped_without_valid_coordinates": 95,
       "by_type": {
-        "VUT": 2581,
+        "VUT": 2576,
         "AT": 4
       },
       "by_group": {
-        "Completa": 2500,
+        "Completa": 2495,
         "Por habitaciones": 81,
         "Edificio/Complejo": 3,
         "Conjunto": 1
@@ -1160,10 +1163,10 @@
         "1130": 2,
         "1139": 1,
         "11100": 1,
-        "11130": 1525,
+        "11130": 1523,
         "11131": 1,
         "11138": 8,
-        "11139": 1042,
+        "11139": 1039,
         "11140": 1,
         "11149": 1,
         "11300": 1,
@@ -1180,60 +1183,60 @@
         "2022": 227,
         "2023": 266,
         "2024": 351,
-        "2025": 299,
-        "2026": 178
+        "2025": 291,
+        "2026": 181
       },
       "companies": [
         {
-          "name": "CAMPOMAR TRAVEL, S.L.",
-          "count": 34
+          "name": "CAMPOMAR TRAVEL S.L.",
+          "count": 46
+        },
+        {
+          "name": "HOLIDAYS INCOMING S.L.",
+          "count": 28
         },
         {
           "name": "ALQUILARE WEB",
           "count": 26
         },
         {
-          "name": "HOLIDAYS INCOMING S.L.",
-          "count": 25
-        },
-        {
           "name": "MODERN SYSTEM CONCEPT SANCTI PETRI SL",
-          "count": 13
-        },
-        {
-          "name": "CAMPOMAR TRAVEL S.L.",
-          "count": 12
-        },
-        {
-          "name": "HI ARRENDAMIENTOS Y CESIONES SL",
-          "count": 9
+          "count": 20
         },
         {
           "name": "GONZEST 19 SL",
+          "count": 8
+        },
+        {
+          "name": "ALQUILERES LA BARROSA S.L.",
           "count": 7
         },
         {
-          "name": "Modern System Concept Sancti Petri SL",
+          "name": "HI ARRENDAMIENTOS Y CESIONES SL",
           "count": 7
+        },
+        {
+          "name": "YSNARA SL",
+          "count": 5
         },
         {
           "name": "PROCOVISUR GRUPO DE EMPRESAS S.L.",
           "count": 5
         },
         {
-          "name": "ALQUILERES LA BARROSA, S.L.",
-          "count": 4
-        },
-        {
           "name": "Roartana SLU",
           "count": 4
         },
         {
-          "name": "YSANARA SL",
-          "count": 4
+          "name": "SOCIEDAD PATRIMONIAL LA SERREZUELA, S.L.",
+          "count": 3
         },
         {
-          "name": "EMPUL CONSULTING 2021 S.L",
+          "name": "EMPUL CONSULTING 2021 SL",
+          "count": 3
+        },
+        {
+          "name": "FORMATEC CENTER S.L.",
           "count": 3
         },
         {
@@ -1245,19 +1248,19 @@
           "count": 3
         }
       ],
-      "individuals_count": 2261
+      "individuals_count": 2251
     },
     "chipiona": {
       "name": "Chipiona",
-      "total": 715,
-      "places": 4035,
-      "skipped_without_valid_coordinates": 50,
+      "total": 712,
+      "places": 4016,
+      "skipped_without_valid_coordinates": 57,
       "by_type": {
-        "VUT": 712,
+        "VUT": 709,
         "AT": 3
       },
       "by_group": {
-        "Completa": 699,
+        "Completa": 696,
         "Por habitaciones": 13,
         "Edificio/Complejo": 2,
         "Conjunto": 1
@@ -1267,7 +1270,7 @@
         "11030": 1,
         "11150": 1,
         "11520": 5,
-        "11550": 697,
+        "11550": 694,
         "14400": 1,
         "18014": 1,
         "28049": 1,
@@ -1287,16 +1290,20 @@
         "2022": 70,
         "2023": 66,
         "2024": 145,
-        "2025": 141,
+        "2025": 138,
         "2026": 78
       },
       "companies": [
         {
-          "name": "INMOPUNTA ALSOL, SL",
-          "count": 12
+          "name": "INMOPUNTA ALSOL SL",
+          "count": 13
         },
         {
-          "name": "GESTION INTEGRAL DE PROPIEDADES LYRIOS HOMES, S.L.",
+          "name": "STAYCARE S.L.U.",
+          "count": 5
+        },
+        {
+          "name": "GESTION INTEGRAL DE PROPIEDADES LYRIOS HOMES",
           "count": 3
         },
         {
@@ -1304,11 +1311,23 @@
           "count": 3
         },
         {
+          "name": "Ace y Tie Servicios y Promociones SL",
+          "count": 3
+        },
+        {
+          "name": "ARROYO PALOMO SOCIEDAD LIMINTADA",
+          "count": 3
+        },
+        {
           "name": "MILÉSIMAS GRUPO HERMANOS CRUZ SL",
           "count": 2
         },
         {
-          "name": "STAYCARE, S.L.U.",
+          "name": "SONDEOS PUEBLA SL",
+          "count": 2
+        },
+        {
+          "name": "SUCAR INVESTMENT 2013 S.L.",
           "count": 2
         },
         {
@@ -1334,53 +1353,38 @@
         {
           "name": "2A&2J INVERSIONES SOCIEDAD DE RESPONSABILIDAD LIMITADA",
           "count": 2
-        },
-        {
-          "name": "STAYCARE SLU",
-          "count": 2
-        },
-        {
-          "name": "ARROYO PALOMO SOCIEDAD LIMITADA",
-          "count": 2
-        },
-        {
-          "name": "ANDASOL PLUS, SL",
-          "count": 2
-        },
-        {
-          "name": "Ace y Tie Servicios y Promociones SL",
-          "count": 2
         }
       ],
-      "individuals_count": 626
+      "individuals_count": 623
     },
     "conil-de-la-frontera": {
       "name": "Conil de la Frontera",
-      "total": 2993,
-      "places": 16426,
-      "skipped_without_valid_coordinates": 76,
+      "total": 2999,
+      "places": 16489,
+      "skipped_without_valid_coordinates": 87,
       "by_type": {
-        "VUT": 2969,
-        "AT": 24
+        "VUT": 2974,
+        "AT": 25
       },
       "by_group": {
-        "Completa": 2902,
+        "Completa": 2907,
         "Por habitaciones": 65,
         "Edificio/Complejo": 13,
-        "Conjunto": 11,
+        "Conjunto": 12,
         "sin dato": 2
       },
       "by_postal_code": {
         "1140": 2,
         "11130": 1,
-        "11140": 2569,
-        "11149": 418,
+        "11140": 2572,
+        "11149": 421,
         "11190": 1,
         "11410": 1,
         "11500": 1
       },
       "by_year": {
         "2006": 1,
+        "2011": 1,
         "2012": 1,
         "2016": 317,
         "2017": 473,
@@ -1391,13 +1395,21 @@
         "2022": 257,
         "2023": 171,
         "2024": 287,
-        "2025": 347,
-        "2026": 131
+        "2025": 344,
+        "2026": 139
       },
       "companies": [
         {
           "name": "NATIVE RENTAL HOMES SL",
-          "count": 5
+          "count": 8
+        },
+        {
+          "name": "VILLAS FLAMENCO BAHIA DE CONIL S.L",
+          "count": 4
+        },
+        {
+          "name": "LAS CASITAS CB",
+          "count": 4
         },
         {
           "name": "CONILSOLYPLAYA SL",
@@ -1420,15 +1432,15 @@
           "count": 3
         },
         {
+          "name": "VILA HOME ROC 3",
+          "count": 3
+        },
+        {
           "name": "ACTIVALTRADI SL",
           "count": 3
         },
         {
-          "name": "DOSXTREMOS CB",
-          "count": 3
-        },
-        {
-          "name": "NATIVE RENTAL HOMES, S.L.",
+          "name": "Inmobiliaria Conil Casa de la Luz SL",
           "count": 3
         },
         {
@@ -1436,27 +1448,19 @@
           "count": 3
         },
         {
-          "name": "VILLAS FLAMENCO BAHIA DE CONIL S.L",
+          "name": "HOTEL RESIDENCIA GERIATRICA 1ºDE MAYO SL",
           "count": 3
         },
         {
-          "name": "APARTAMENTOS ANDALMAR S.L.",
+          "name": "APARTAMENTOS ANDALMAR",
           "count": 3
         },
         {
           "name": "SANSILCO PATRIMONIAL, S.L",
           "count": 3
-        },
-        {
-          "name": "playa conil cb",
-          "count": 2
-        },
-        {
-          "name": "QUINTANA FONTANILLA, S.L.",
-          "count": 2
         }
       ],
-      "individuals_count": 2743
+      "individuals_count": 2747
     },
     "espera": {
       "name": "Espera",
@@ -1541,16 +1545,16 @@
     },
     "jerez-de-la-frontera": {
       "name": "Jerez de la Frontera",
-      "total": 1458,
-      "places": 7974,
-      "skipped_without_valid_coordinates": 27,
+      "total": 1452,
+      "places": 7940,
+      "skipped_without_valid_coordinates": 28,
       "by_type": {
-        "VUT": 1431,
+        "VUT": 1425,
         "AT": 27
       },
       "by_group": {
-        "Completa": 1309,
-        "Por habitaciones": 122,
+        "Completa": 1304,
+        "Por habitaciones": 121,
         "Edificio/Complejo": 21,
         "Conjunto": 6
       },
@@ -1560,13 +1564,13 @@
         "11204": 2,
         "11400": 2,
         "11401": 219,
-        "11402": 288,
-        "11403": 442,
+        "11402": 289,
+        "11403": 438,
         "11404": 94,
-        "11405": 139,
-        "11406": 71,
-        "11407": 70,
-        "11408": 115,
+        "11405": 138,
+        "11406": 70,
+        "11407": 68,
+        "11408": 116,
         "11503": 1,
         "11570": 2,
         "11579": 1,
@@ -1580,57 +1584,49 @@
         "2017": 59,
         "2018": 127,
         "2019": 174,
-        "2020": 83,
+        "2020": 82,
         "2021": 74,
-        "2022": 152,
-        "2023": 211,
+        "2022": 151,
+        "2023": 210,
         "2024": 245,
-        "2025": 246,
-        "2026": 18
+        "2025": 240,
+        "2026": 21
       },
       "companies": [
         {
           "name": "OLE SOLUTIONS HOLIDAY RENTALS S.L.",
-          "count": 51
+          "count": 54
         },
         {
-          "name": "SHERRYFLAT S.L",
-          "count": 39
+          "name": "SHERRYFLAT SL",
+          "count": 43
         },
         {
-          "name": "ALLO APARTMENTS HOLYDAYS S.L.",
-          "count": 9
+          "name": "ALLO APARTMENTS HOLYDAYS S.L.U.",
+          "count": 18
+        },
+        {
+          "name": "SMART RENT GESTION DE INMUEBLE",
+          "count": 10
         },
         {
           "name": "Benbo Adminnistración y Servicios SL",
           "count": 8
         },
         {
-          "name": "SMART RENT GESTION DE INMUEBLES S.L.",
+          "name": "LOFT Y  APARTAMENTOS JEREZ CENTRO S.L.",
           "count": 6
+        },
+        {
+          "name": "SALGAR1974,SL",
+          "count": 5
         },
         {
           "name": "E-JAG NEGOCIO E INVERSION SL",
           "count": 4
         },
         {
-          "name": "LOFT Y APARTAMENTOS JEREZ CENTRO S.L.",
-          "count": 4
-        },
-        {
-          "name": "ALLO APARTMENTS HOLYDAYS S.L.U.",
-          "count": 4
-        },
-        {
-          "name": "Allo Apartments Holydays SLU",
-          "count": 4
-        },
-        {
-          "name": "SHERRYFLAT SL",
-          "count": 4
-        },
-        {
-          "name": "SALGAR1974, SL",
+          "name": "RCJ PEREZ SL",
           "count": 3
         },
         {
@@ -1642,15 +1638,23 @@
           "count": 3
         },
         {
+          "name": "APARTAMENTOS TURISTICOS A. PARRA, C.B.",
+          "count": 3
+        },
+        {
           "name": "INVERSIONES INMOBILIARIAS JRT SL",
           "count": 3
         },
         {
-          "name": "RCJ PEREZ",
+          "name": "INVERSIONES CHEZ NOUS SL",
+          "count": 2
+        },
+        {
+          "name": "LA AGACHADIZA, S.L.",
           "count": 2
         }
       ],
-      "individuals_count": 1169
+      "individuals_count": 1159
     },
     "jimena-de-la-frontera": {
       "name": "Jimena de la Frontera",
@@ -1684,23 +1688,23 @@
     },
     "la-linea-de-la-concepcion": {
       "name": "La Línea de la Concepción",
-      "total": 214,
-      "places": 1247,
+      "total": 211,
+      "places": 1229,
       "skipped_without_valid_coordinates": 12,
       "by_type": {
-        "VUT": 213,
+        "VUT": 210,
         "AT": 1
       },
       "by_group": {
-        "Completa": 192,
-        "Por habitaciones": 21,
+        "Completa": 190,
+        "Por habitaciones": 20,
         "Edificio/Complejo": 1
       },
       "by_postal_code": {
-        "11300": 131,
+        "11300": 129,
         "11301": 1,
         "11315": 13,
-        "11316": 55,
+        "11316": 54,
         "11360": 14
       },
       "by_year": {
@@ -1712,8 +1716,8 @@
         "2021": 5,
         "2022": 23,
         "2023": 25,
-        "2024": 45,
-        "2025": 33,
+        "2024": 44,
+        "2025": 31,
         "2026": 13
       },
       "companies": [
@@ -1722,15 +1726,27 @@
           "count": 2
         },
         {
-          "name": "COSMOMUNDI SLU",
+          "name": "COSMOMUNDI SL",
           "count": 2
         },
         {
-          "name": "TOP PROPERTIES MARBELLA SL",
+          "name": "IGIENI GRUPO INVERSIONES SL",
+          "count": 2
+        },
+        {
+          "name": "TOP PORPERTIES MARBELLA SL",
           "count": 2
         },
         {
           "name": "HEREDEROS DE EMILIO SERRANO C.B.",
+          "count": 2
+        },
+        {
+          "name": "NVERSIONES PUERTAS Y ALEMAN S.L.",
+          "count": 2
+        },
+        {
+          "name": "MULTISEGUROS SEVILLA SL",
           "count": 2
         },
         {
@@ -1746,7 +1762,7 @@
           "count": 1
         },
         {
-          "name": "IGIENI GRUPO INVERSIONES SL",
+          "name": "BERIA LIVING MANAGEMENT SL",
           "count": 1
         },
         {
@@ -1762,40 +1778,28 @@
           "count": 1
         },
         {
-          "name": "INVERSIONES PUERTAS Y ALEMAN SL",
-          "count": 1
-        },
-        {
           "name": "DURMIENDO EN LA CALLE SL",
-          "count": 1
-        },
-        {
-          "name": "INVERSIONES PUERTAS Y ALEMAN, S.L.",
-          "count": 1
-        },
-        {
-          "name": "GESTIONES PROYECTOS Y SERVIVIOS GENERALES ANDALUCES",
           "count": 1
         }
       ],
-      "individuals_count": 187
+      "individuals_count": 184
     },
     "medina-sidonia": {
       "name": "Medina-Sidonia",
-      "total": 54,
-      "places": 280,
+      "total": 53,
+      "places": 274,
       "skipped_without_valid_coordinates": 0,
       "by_type": {
-        "VUT": 53,
+        "VUT": 52,
         "AT": 1
       },
       "by_group": {
-        "Completa": 49,
+        "Completa": 48,
         "Por habitaciones": 4,
         "Conjunto": 1
       },
       "by_postal_code": {
-        "11170": 54
+        "11170": 53
       },
       "by_year": {
         "2012": 1,
@@ -1805,7 +1809,7 @@
         "2021": 6,
         "2022": 3,
         "2023": 11,
-        "2024": 14,
+        "2024": 13,
         "2025": 5,
         "2026": 2
       },
@@ -1831,22 +1835,22 @@
           "count": 1
         }
       ],
-      "individuals_count": 49
+      "individuals_count": 48
     },
     "olvera": {
       "name": "Olvera",
-      "total": 24,
-      "places": 132,
+      "total": 23,
+      "places": 127,
       "skipped_without_valid_coordinates": 3,
       "by_type": {
-        "VUT": 24
+        "VUT": 23
       },
       "by_group": {
-        "Completa": 22,
+        "Completa": 21,
         "Por habitaciones": 2
       },
       "by_postal_code": {
-        "11690": 24
+        "11690": 23
       },
       "by_year": {
         "2018": 2,
@@ -1855,11 +1859,11 @@
         "2022": 3,
         "2023": 2,
         "2024": 2,
-        "2025": 5,
+        "2025": 4,
         "2026": 2
       },
       "companies": [],
-      "individuals_count": 24
+      "individuals_count": 23
     },
     "paterna-de-rivera": {
       "name": "Paterna de Rivera",
@@ -1913,27 +1917,29 @@
     },
     "el-puerto-de-santa-maria": {
       "name": "El Puerto de Santa María",
-      "total": 1831,
-      "places": 10642,
+      "total": 1832,
+      "places": 10733,
       "skipped_without_valid_coordinates": 3,
       "by_type": {
-        "VUT": 1828,
-        "AT": 3
+        "VUT": 1827,
+        "AT": 5
       },
       "by_group": {
-        "Completa": 1760,
+        "Completa": 1759,
         "Por habitaciones": 65,
+        "Edificio/Complejo": 3,
         "sin dato": 3,
-        "Conjunto": 2,
-        "Edificio/Complejo": 1
+        "Conjunto": 2
       },
       "by_postal_code": {
         "1500": 1,
         "11150": 2,
         "11407": 1,
-        "11500": 1827
+        "11500": 1828
       },
       "by_year": {
+        "2004": 1,
+        "2010": 1,
         "2016": 96,
         "2017": 145,
         "2018": 184,
@@ -1941,34 +1947,34 @@
         "2020": 116,
         "2021": 126,
         "2022": 227,
-        "2023": 239,
+        "2023": 238,
         "2024": 398,
         "2025": 113,
         "2026": 1
       },
       "companies": [
         {
-          "name": "GUADALETE GESTION TURISTICA, S.L.",
-          "count": 18
+          "name": "GUADALETE GESTIÓN TURÍSTICA SL",
+          "count": 26
         },
         {
           "name": "OLE SOLUTIONS HOLIDAY RENTALS S.L.",
           "count": 12
         },
         {
-          "name": "GINVA REAL ESTATE SLU",
-          "count": 7
+          "name": "GINVA REAL ESTATE SL",
+          "count": 9
+        },
+        {
+          "name": "FERRYS INVERSIONES S.L.",
+          "count": 8
         },
         {
           "name": "Benbo Adminnistración y Servicios SL",
           "count": 5
         },
         {
-          "name": "GUADALETE GESTION TURISTICA SL",
-          "count": 5
-        },
-        {
-          "name": "YOZ S.L",
+          "name": "YOZ s.l.",
           "count": 4
         },
         {
@@ -1976,56 +1982,56 @@
           "count": 4
         },
         {
-          "name": "FERRYS INVERSIONES SL",
+          "name": "INVERSIONES EL ITALIANO SL",
           "count": 4
         },
         {
-          "name": "AC GESTION CADIZ S.L.",
+          "name": "CASA PALACIO DE LOS LEONES, S.L.",
+          "count": 3
+        },
+        {
+          "name": "MASEL ESTUDIO, S.L.",
+          "count": 3
+        },
+        {
+          "name": "AGRICOSUR S.L.",
+          "count": 3
+        },
+        {
+          "name": "PISGO DE INVERSIONES",
+          "count": 3
+        },
+        {
+          "name": "BODEGAS PEÑA DE HITA SL",
+          "count": 3
+        },
+        {
+          "name": "AC GESTION CADIZ",
           "count": 3
         },
         {
           "name": "PROMOTORA DE VIVIENDAS ALGECIREÑA SL",
           "count": 2
-        },
-        {
-          "name": "COTO DE LA ISLETA SL",
-          "count": 2
-        },
-        {
-          "name": "CONSULTORIA Y GESTION CAVANILLES S.L.",
-          "count": 2
-        },
-        {
-          "name": "MASEL ESTUDIO SL",
-          "count": 2
-        },
-        {
-          "name": "PATRIMONIO FAMILIA SALCEDO SL",
-          "count": 2
-        },
-        {
-          "name": "MI CASA DEL PUERTO PARA TI SL",
-          "count": 2
         }
       ],
-      "individuals_count": 1560
+      "individuals_count": 1559
     },
     "puerto-real": {
       "name": "Puerto Real",
-      "total": 190,
-      "places": 1049,
+      "total": 189,
+      "places": 1041,
       "skipped_without_valid_coordinates": 2,
       "by_type": {
-        "VUT": 190
+        "VUT": 189
       },
       "by_group": {
-        "Completa": 171,
+        "Completa": 170,
         "Por habitaciones": 19
       },
       "by_postal_code": {
         "519": 1,
         "1510": 1,
-        "11510": 159,
+        "11510": 158,
         "11518": 5,
         "11519": 23,
         "11540": 1
@@ -2040,7 +2046,7 @@
         "2022": 15,
         "2023": 28,
         "2024": 48,
-        "2025": 36,
+        "2025": 35,
         "2026": 7
       },
       "companies": [
@@ -2057,11 +2063,11 @@
           "count": 1
         },
         {
-          "name": "Calle Real 14 S.L.",
+          "name": "CALLE REAL 14 SL",
           "count": 1
         },
         {
-          "name": "Gades Gestión Turística SL",
+          "name": "Gades Gestión Turística",
           "count": 1
         },
         {
@@ -2073,7 +2079,7 @@
           "count": 1
         }
       ],
-      "individuals_count": 182
+      "individuals_count": 181
     },
     "puerto-serrano": {
       "name": "Puerto Serrano",
@@ -2089,57 +2095,59 @@
     },
     "rota": {
       "name": "Rota",
-      "total": 1141,
-      "places": 6968,
-      "skipped_without_valid_coordinates": 15,
+      "total": 1136,
+      "places": 7017,
+      "skipped_without_valid_coordinates": 16,
       "by_type": {
-        "VUT": 1136,
-        "AT": 5
+        "VUT": 1129,
+        "AT": 7
       },
       "by_group": {
-        "Completa": 1111,
+        "Completa": 1104,
         "Por habitaciones": 25,
-        "Edificio/Complejo": 5
+        "Edificio/Complejo": 5,
+        "Conjunto": 2
       },
       "by_postal_code": {
         "11205": 1,
         "11420": 1,
-        "11520": 1130,
+        "11520": 1125,
         "11550": 9
       },
       "by_year": {
+        "2012": 1,
         "2016": 40,
         "2017": 71,
-        "2018": 99,
-        "2019": 175,
+        "2018": 100,
+        "2019": 174,
         "2020": 72,
-        "2021": 100,
+        "2021": 99,
         "2022": 134,
-        "2023": 129,
+        "2023": 128,
         "2024": 158,
-        "2025": 132,
-        "2026": 31
+        "2025": 127,
+        "2026": 32
       },
       "companies": [
         {
-          "name": "STAYCARE, S.L.U.",
-          "count": 21
+          "name": "STAYCARE S.L.U.",
+          "count": 32
         },
         {
-          "name": "INMOPUNTA ALSOL, SL",
-          "count": 14
+          "name": "INMOPUNTA ALSOL SL",
+          "count": 19
         },
         {
-          "name": "STAYCARE SLU",
+          "name": "INVERSIONES PATRIMONIALES 340 SL",
           "count": 5
+        },
+        {
+          "name": "MISSISSIPPI WORLD S.L.",
+          "count": 4
         },
         {
           "name": "OLE SOLUTIONS HOLIDAY RENTALS S.L.",
           "count": 4
-        },
-        {
-          "name": "INVERSIONES PATRIMONIALES TRES CUARENTA, S.L.",
-          "count": 3
         },
         {
           "name": "TCO, Sociedad Cooperativa",
@@ -2150,23 +2158,11 @@
           "count": 3
         },
         {
-          "name": "INMOPUNTA ALSOL S.L.",
-          "count": 3
-        },
-        {
-          "name": "MISSISSIPPI WORLD SL",
-          "count": 3
-        },
-        {
-          "name": "STAYCARE S.L.U.",
-          "count": 3
-        },
-        {
           "name": "PREVISION DE VIVIENDAS PARA SOCIOS",
           "count": 2
         },
         {
-          "name": "HOTELES BELLAVISTA, SA",
+          "name": "HOTELES BELLAVISTA SA",
           "count": 2
         },
         {
@@ -2174,32 +2170,44 @@
           "count": 2
         },
         {
-          "name": "INMOPUNTA ALSOL S.L",
+          "name": "CASA ATLANTICA 2011 SL",
           "count": 2
         },
         {
-          "name": "CASA ATLANTICA 2011 SL",
+          "name": "CALEIDOSCOPE HOMES ROTA SL",
+          "count": 2
+        },
+        {
+          "name": "POSEIDON HOMES ROTA SL",
+          "count": 2
+        },
+        {
+          "name": "BRUCRECIO SL",
+          "count": 2
+        },
+        {
+          "name": "TIMPA SL",
           "count": 2
         }
       ],
-      "individuals_count": 998
+      "individuals_count": 989
     },
     "san-fernando": {
       "name": "San Fernando",
-      "total": 240,
-      "places": 1544,
+      "total": 238,
+      "places": 1534,
       "skipped_without_valid_coordinates": 8,
       "by_type": {
-        "VUT": 236,
+        "VUT": 234,
         "AT": 4
       },
       "by_group": {
-        "Completa": 221,
+        "Completa": 219,
         "Por habitaciones": 15,
         "Conjunto": 4
       },
       "by_postal_code": {
-        "11100": 240
+        "11100": 238
       },
       "by_year": {
         "2016": 3,
@@ -2211,7 +2219,7 @@
         "2022": 24,
         "2023": 39,
         "2024": 69,
-        "2025": 39,
+        "2025": 37,
         "2026": 11
       },
       "companies": [
@@ -2268,7 +2276,7 @@
           "count": 1
         },
         {
-          "name": "GADES GESTIÓN TURÍSTICA SL",
+          "name": "Gades Gestión Turística",
           "count": 1
         },
         {
@@ -2276,7 +2284,7 @@
           "count": 1
         }
       ],
-      "individuals_count": 218
+      "individuals_count": 216
     },
     "san-jose-del-valle": {
       "name": "San José del Valle",
@@ -2304,24 +2312,25 @@
     },
     "san-roque": {
       "name": "San Roque",
-      "total": 1219,
-      "places": 8297,
+      "total": 1218,
+      "places": 8292,
       "skipped_without_valid_coordinates": 31,
       "by_type": {
-        "VUT": 1217,
+        "VUT": 1216,
         "AT": 2
       },
       "by_group": {
-        "Completa": 1199,
+        "Completa": 1198,
         "Por habitaciones": 18,
         "Conjunto": 1,
         "Edificio/Complejo": 1
       },
       "by_postal_code": {
         "1310": 1,
-        "11310": 711,
+        "11300": 1,
+        "11310": 710,
         "11311": 38,
-        "11312": 94,
+        "11312": 93,
         "11313": 4,
         "11314": 1,
         "11315": 2,
@@ -2334,7 +2343,7 @@
         "29400": 1
       },
       "by_year": {
-        "2016": 67,
+        "2016": 66,
         "2017": 125,
         "2018": 76,
         "2019": 155,
@@ -2343,25 +2352,25 @@
         "2022": 154,
         "2023": 167,
         "2024": 174,
-        "2025": 150,
-        "2026": 43
+        "2025": 147,
+        "2026": 46
       },
       "companies": [
         {
-          "name": "SOTOGRANDE SERVICE PROVIDER S.L.U.",
+          "name": "SOTOGRANDE SERVICE PROVIDER, S.L.U.",
+          "count": 11
+        },
+        {
+          "name": "BERIA LIVING MANAGEMENT SL",
           "count": 7
         },
         {
-          "name": "IBERIA LIVING MANAGEMENT SL",
-          "count": 6
-        },
-        {
-          "name": "SOTOGRANDE SERVICE PROVIDER, S.L.U.",
-          "count": 4
-        },
-        {
           "name": "LUXURY SOTOGRANDE S.L.",
-          "count": 4
+          "count": 5
+        },
+        {
+          "name": "RENTAL MANAGER S",
+          "count": 3
         },
         {
           "name": "THREE PROPERTIES INVERSIONES, S.L.",
@@ -2372,10 +2381,6 @@
           "count": 3
         },
         {
-          "name": "HOLT LANE SOTOGRANDE, S.L.",
-          "count": 2
-        },
-        {
           "name": "ACUARTELAR 2016, S.L.",
           "count": 2
         },
@@ -2384,7 +2389,19 @@
           "count": 2
         },
         {
+          "name": "MARINA DEL CORVO SC.",
+          "count": 2
+        },
+        {
           "name": "TATTYKEEL SL",
+          "count": 2
+        },
+        {
+          "name": "ZAPINVEST HOLIDAYES SEASVIEWS SL",
+          "count": 2
+        },
+        {
+          "name": "LESLA S.A.",
           "count": 2
         },
         {
@@ -2396,32 +2413,24 @@
           "count": 2
         },
         {
-          "name": "BEIGASUR 08 SL",
-          "count": 2
-        },
-        {
-          "name": "GUILLEN BROKER  S.L.",
-          "count": 2
-        },
-        {
-          "name": "PRADILLO 62, S.L.",
+          "name": "EUROBUILD REAL STATE SL",
           "count": 2
         }
       ],
-      "individuals_count": 946
+      "individuals_count": 945
     },
     "sanlucar-de-barrameda": {
       "name": "Sanlúcar de Barrameda",
-      "total": 1455,
-      "places": 8255,
-      "skipped_without_valid_coordinates": 49,
+      "total": 1445,
+      "places": 8201,
+      "skipped_without_valid_coordinates": 51,
       "by_type": {
-        "VUT": 1447,
+        "VUT": 1437,
         "AT": 8
       },
       "by_group": {
-        "Completa": 1378,
-        "Por habitaciones": 69,
+        "Completa": 1369,
+        "Por habitaciones": 68,
         "Edificio/Complejo": 5,
         "Conjunto": 3
       },
@@ -2430,7 +2439,7 @@
         "11450": 1,
         "11510": 1,
         "11520": 1,
-        "11540": 1447,
+        "11540": 1437,
         "11550": 1,
         "15540": 1,
         "41005": 1,
@@ -2446,24 +2455,28 @@
         "2022": 207,
         "2023": 190,
         "2024": 255,
-        "2025": 199,
-        "2026": 84
+        "2025": 185,
+        "2026": 88
       },
       "companies": [
         {
           "name": "GATE RENTALS, S.L.",
-          "count": 12
+          "count": 13
         },
         {
           "name": "LEAD GENERATION COMPANY SPAIN, S.L.",
           "count": 8
         },
         {
-          "name": "HOLYDAY ALYMA, S.L.",
+          "name": "HOLIDAY ALYMA",
+          "count": 8
+        },
+        {
+          "name": "BOBIO SANLÚCAR INMOBILIARIA SL",
           "count": 4
         },
         {
-          "name": "EL PAISANO ANDALUZ, S.L.",
+          "name": "EL PAISANO ANDALUZ SL",
           "count": 4
         },
         {
@@ -2471,7 +2484,19 @@
           "count": 3
         },
         {
-          "name": "M.C.B. AGRIGRANJA S.L.",
+          "name": "LA CASA DE MARIQUITA TRASQUILA HOLDING S.L.U",
+          "count": 3
+        },
+        {
+          "name": "EXCLUSIVE BUSINESS MANAGEMENT S.L.",
+          "count": 3
+        },
+        {
+          "name": "LA CAPILLITA 21, S.C",
+          "count": 3
+        },
+        {
+          "name": "M.C.B.Agrigranja S.L.",
           "count": 3
         },
         {
@@ -2479,23 +2504,11 @@
           "count": 3
         },
         {
-          "name": "HOLIDAY ALYMA S.L",
-          "count": 3
-        },
-        {
-          "name": "FARO REAL INMOBILIARIA SL",
-          "count": 3
-        },
-        {
-          "name": "JEMALURI, S.L.",
+          "name": "JEMALURI SL",
           "count": 2
         },
         {
-          "name": "Enea Zul, SL",
-          "count": 2
-        },
-        {
-          "name": "LA CASA DE MARIQUITA TRASQUILA HOLDING S.L.",
+          "name": "ENEA ZUL SL",
           "count": 2
         },
         {
@@ -2505,28 +2518,24 @@
         {
           "name": "FEROL, S.L.",
           "count": 2
-        },
-        {
-          "name": "PROELIUM INICIATIVAS, S.L.",
-          "count": 2
         }
       ],
-      "individuals_count": 1293
+      "individuals_count": 1282
     },
     "setenil-de-las-bodegas": {
       "name": "Setenil de las Bodegas",
-      "total": 23,
-      "places": 119,
+      "total": 22,
+      "places": 117,
       "skipped_without_valid_coordinates": 1,
       "by_type": {
-        "VUT": 23
+        "VUT": 22
       },
       "by_group": {
-        "Completa": 22,
+        "Completa": 21,
         "Por habitaciones": 1
       },
       "by_postal_code": {
-        "11692": 22,
+        "11692": 21,
         "11962": 1
       },
       "by_year": {
@@ -2534,7 +2543,7 @@
         "2021": 3,
         "2023": 6,
         "2024": 8,
-        "2025": 3,
+        "2025": 2,
         "2026": 2
       },
       "companies": [
@@ -2543,7 +2552,7 @@
           "count": 1
         },
         {
-          "name": "PRIETO MARIN SL",
+          "name": "Oneday2b, SOCIEDAD LIMITADA",
           "count": 1
         },
         {
@@ -2551,21 +2560,21 @@
           "count": 1
         }
       ],
-      "individuals_count": 20
+      "individuals_count": 19
     },
     "tarifa": {
       "name": "Tarifa",
-      "total": 2919,
-      "places": 15589,
-      "skipped_without_valid_coordinates": 95,
+      "total": 2918,
+      "places": 15644,
+      "skipped_without_valid_coordinates": 99,
       "by_type": {
-        "VUT": 2902,
-        "AT": 17
+        "VUT": 2898,
+        "AT": 20
       },
       "by_group": {
-        "Completa": 2820,
+        "Completa": 2816,
         "Por habitaciones": 79,
-        "Edificio/Complejo": 9,
+        "Edificio/Complejo": 12,
         "Conjunto": 8,
         "sin dato": 3
       },
@@ -2574,7 +2583,7 @@
         "11280": 1,
         "11339": 1,
         "11370": 1,
-        "11380": 1725,
+        "11380": 1724,
         "11381": 1,
         "11390": 14,
         "11391": 200,
@@ -2587,82 +2596,84 @@
       },
       "by_year": {
         "1990": 1,
+        "1996": 1,
         "2000": 1,
+        "2010": 1,
         "2016": 430,
-        "2017": 329,
+        "2017": 330,
         "2018": 305,
-        "2019": 318,
-        "2020": 140,
+        "2019": 317,
+        "2020": 139,
         "2021": 246,
         "2022": 292,
         "2023": 210,
         "2024": 253,
-        "2025": 260,
-        "2026": 134
+        "2025": 251,
+        "2026": 141
       },
       "companies": [
         {
           "name": "ZAHARA ALQUILERES SL",
-          "count": 67
+          "count": 81
         },
         {
           "name": "TARIFA COZY HOUSE SL",
-          "count": 37
+          "count": 38
         },
         {
           "name": "ABBANA SERVICIOS INMOBILIARIOS, S.L",
           "count": 27
         },
         {
-          "name": "ZAHARA ALQUILERES, S.L.",
-          "count": 14
-        },
-        {
-          "name": "SimplyTarifa S.L.",
-          "count": 10
+          "name": "Servicios Inmobiliarios Nuesta Zahara, S.L",
+          "count": 12
         },
         {
           "name": "ENJOY TARIFA S.L.",
-          "count": 7
-        },
-        {
-          "name": "Ovando Suites, S.L.",
-          "count": 5
-        },
-        {
-          "name": "FORSALEINTARIFA SL",
-          "count": 5
-        },
-        {
-          "name": "Serv Inmob Nuestra Zahara, S.L.",
-          "count": 5
+          "count": 9
         },
         {
           "name": "Ovando Suites S.L.",
+          "count": 9
+        },
+        {
+          "name": "SimplyTarifa SL",
+          "count": 9
+        },
+        {
+          "name": "FORSALEINTARIFA Sl",
+          "count": 7
+        },
+        {
+          "name": "OPTIMA ATLANTICO INMOBILIARIA SL",
+          "count": 5
+        },
+        {
+          "name": "AC GESTION CADIZ",
+          "count": 5
+        },
+        {
+          "name": "Shopping Velute SL",
           "count": 4
         },
         {
-          "name": "Servicios Inmobiliarios Nuestra Zahara, S.L.",
+          "name": "LOFT Y  APARTAMENTOS JEREZ CENTRO S.L.",
           "count": 4
         },
         {
-          "name": "AC GESTION CADIZ S.L.",
+          "name": "G.INFANTE INVERSIONES SL",
           "count": 4
+        },
+        {
+          "name": "KUM KUM TARIFA SL",
+          "count": 3
         },
         {
           "name": "Dominguez Ramirez Hermanos SL",
           "count": 3
-        },
-        {
-          "name": "ALTAIR ZUL S.L",
-          "count": 3
-        },
-        {
-          "name": "SA CADIRETA SL",
-          "count": 3
         }
       ],
-      "individuals_count": 2376
+      "individuals_count": 2372
     },
     "torre-alhaquime": {
       "name": "Torre Alháquime",
@@ -2696,11 +2707,11 @@
       },
       "companies": [
         {
-          "name": "GATE RENTALS SL",
+          "name": "GATE RENTALS, S.L.",
           "count": 1
         },
         {
-          "name": "LA CASA DE MARIQUITA TRASQUILA HOLDING S.L.",
+          "name": "LA CASA DE MARIQUITA TRASQUILA HOLDING S.L.U",
           "count": 1
         }
       ],
@@ -2743,26 +2754,29 @@
     },
     "vejer-de-la-frontera": {
       "name": "Vejer de la Frontera",
-      "total": 400,
-      "places": 1932,
-      "skipped_without_valid_coordinates": 35,
+      "total": 402,
+      "places": 1990,
+      "skipped_without_valid_coordinates": 36,
       "by_type": {
-        "VUT": 395,
-        "AT": 5
+        "VUT": 394,
+        "AT": 8
       },
       "by_group": {
-        "Completa": 383,
+        "Completa": 382,
         "Por habitaciones": 11,
-        "Conjunto": 5,
+        "Conjunto": 7,
+        "Edificio/Complejo": 1,
         "sin dato": 1
       },
       "by_postal_code": {
         "1150": 1,
-        "11150": 350,
+        "11150": 351,
         "11158": 2,
-        "11159": 47
+        "11159": 48
       },
       "by_year": {
+        "2006": 1,
+        "2008": 1,
         "2016": 1,
         "2018": 13,
         "2019": 48,
@@ -2771,13 +2785,29 @@
         "2022": 48,
         "2023": 33,
         "2024": 66,
-        "2025": 104,
-        "2026": 52
+        "2025": 101,
+        "2026": 55
       },
       "companies": [
         {
+          "name": "Gestion de Alojamientos Turísticos S.L.U.",
+          "count": 3
+        },
+        {
+          "name": "CASAS CURRIPLAYA C.B",
+          "count": 2
+        },
+        {
           "name": "HERMANOS MERA MARCHANTE CB",
           "count": 2
+        },
+        {
+          "name": "DOGOSUR CONSTRUCCION SL",
+          "count": 2
+        },
+        {
+          "name": "APARTAMENTOS TURÍSTICOS RAGEL COSTA S.L.",
+          "count": 1
         },
         {
           "name": "SEFARDVEJER, S.L.",
@@ -2796,10 +2826,6 @@
           "count": 1
         },
         {
-          "name": "CASAS CURRIPLAYA CB",
-          "count": 1
-        },
-        {
           "name": "FORMATEC CENTER S.L.",
           "count": 1
         },
@@ -2812,7 +2838,7 @@
           "count": 1
         },
         {
-          "name": "APARTAMENTOS ANDALMAR S.L.",
+          "name": "APARTAMENTOS ANDALMAR",
           "count": 1
         },
         {
@@ -2820,23 +2846,11 @@
           "count": 1
         },
         {
-          "name": "HAZA DEL CAMINO SL",
-          "count": 1
-        },
-        {
-          "name": "PLURAKONSA S.L",
-          "count": 1
-        },
-        {
-          "name": "DOGOSUR CONSTRUCCIONES SL",
-          "count": 1
-        },
-        {
-          "name": "DOGOSUR CONSTRUCCION SL",
+          "name": "HAZA DEL CAMINO, S.L.",
           "count": 1
         }
       ],
-      "individuals_count": 374
+      "individuals_count": 375
     },
     "villaluenga-del-rosario": {
       "name": "Villaluenga del Rosario",
@@ -2887,17 +2901,18 @@
     },
     "zahara-de-la-sierra": {
       "name": "Zahara de la Sierra",
-      "total": 15,
-      "places": 87,
+      "total": 16,
+      "places": 93,
       "skipped_without_valid_coordinates": 2,
       "by_type": {
-        "VUT": 15
+        "VUT": 16
       },
       "by_group": {
-        "Completa": 14,
+        "Completa": 15,
         "Por habitaciones": 1
       },
       "by_postal_code": {
+        "11679": 1,
         "11688": 15
       },
       "by_year": {
@@ -2907,7 +2922,7 @@
         "2022": 1,
         "2023": 4,
         "2025": 5,
-        "2026": 1
+        "2026": 2
       },
       "companies": [
         {
@@ -2923,7 +2938,7 @@
           "count": 1
         }
       ],
-      "individuals_count": 13
+      "individuals_count": 14
     }
   }
 }

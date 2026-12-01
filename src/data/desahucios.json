@@ -1,7 +1,7 @@
 {
   "source": "Consejo General del Poder Judicial, Estadística Judicial: efecto de la crisis en los órganos judiciales, series por provincias. Lanzamientos practicados",
   "source_url": "https://www.poderjudicial.es/cgpj/es/Temas/Estadistica-Judicial/Estudios-e-Informes/Efecto-de-la-Crisis-en-los-organos-judiciales/",
-  "file_url": "https://www.poderjudicial.es/stfls/ESTADISTICA/FICHEROS/Crisis/Series%20-%20Efecto%20de%20la%20crisis%20en%20los%20organos%20judiciales%20por%20provincias%202T-2026.xlsx?t=202611015252",
+  "file_url": "https://www.poderjudicial.es/stfls/ESTADISTICA/FICHEROS/Crisis/Series%20-%20Efecto%20de%20la%20crisis%20en%20los%20organos%20judiciales%20por%20provincias%202T-2026.xlsx?t=202612022555",
   "province": "Cádiz",
   "last_quarter": "2026-T2",
   "last_full_year": "2025",
@@ -388,5 +388,5 @@
       "2026-T2": 14
     }
   },
-  "generated_at": "2026-11-01"
+  "generated_at": "2026-12-01"
 }
