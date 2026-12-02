@@ -11,6 +11,8 @@ type AgendaEvent = {
   modality?: "in_person" | "online" | "hybrid";
   online_url?: string | null;
   description: string | null;
+  on_hold?: boolean;
+  hold_note?: string | null;
 };
 
 // En desarrollo se puede apuntar a un Sindicadas local: PUBLIC_AGENDA_SOURCE=http://localhost:3000/agenda.json
@@ -37,6 +39,13 @@ const render = (event: AgendaEvent, full: boolean) => {
   const when = event.all_day ? fmt(start, { weekday: "long" }) : `${fmt(start, { weekday: "long" })} · ${fmt(start, { hour: "2-digit", minute: "2-digit" })}`;
   body.append(el("p", "font-mono text-xs uppercase tracking-widest text-neutral-600", `${when} · ${event.kind_name}`));
   body.append(el("h3", "display mt-1 text-2xl md:text-3xl", event.title));
+  // Por confirmar: la fecha o el sitio pueden cambiar; la nota dice qué falta.
+  if (event.on_hold) {
+    const hold = el("p", "mt-2 text-neutral-800");
+    hold.append(el("span", "mr-2 inline-block bg-amber-200 px-2 py-0.5 font-mono text-xs uppercase tracking-widest", "Por confirmar"));
+    if (event.hold_note) hold.append(event.hold_note);
+    body.append(hold);
+  }
   const online = event.modality === "online" || event.modality === "hybrid";
   const place = event.modality === "online" ? "Online" : [event.location, event.modality === "hybrid" ? "online" : null].filter(Boolean).join(" y ");
   if (place) {
